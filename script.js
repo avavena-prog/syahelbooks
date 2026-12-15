@@ -4,7 +4,7 @@
 // ==================================================
 
 const STORE = {
-  whatsapp: "6281234567890",
+  whatsapp: "628979913196",
   instagram: "https://instagram.com/",
   email: "syahelbooks@gmail.com"
 };
